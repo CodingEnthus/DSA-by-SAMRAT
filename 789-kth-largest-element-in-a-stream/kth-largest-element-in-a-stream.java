@@ -3,12 +3,13 @@ class KthLargest {
     int k;
     public KthLargest(int k, int[] nums) {
         this.k=k;
-        for(int i=0;i<nums.length;i++){
-            pq.offer(nums[i]);
+        for(int num:nums){
+            pq.offer(num);
             if(pq.size()>k){
                 pq.poll();
             }
         }
+        
     }
     
     public int add(int val) {
@@ -17,6 +18,8 @@ class KthLargest {
             pq.poll();
         }
         return pq.peek();
+        
+        
     }
 }
 
