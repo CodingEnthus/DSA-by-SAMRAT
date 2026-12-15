@@ -22,12 +22,11 @@ class Solution {
                 pq.poll();
             }
         }
-        while(pq.size()!=0){
             for(int i=0;i<k;i++){
                     Pair p=pq.poll();
                     ans[i]=p.point;
             }
-        }
+        
         return ans;
 
         
